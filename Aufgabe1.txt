@@ -1,0 +1,28 @@
+a) 
+0.01 GeV: die Myonen werden an dem Block gestoppt
+Dominant:
+Beta-Zerfall: mu- + p—>n + nu_mu 
++ Ionisierung: gamma-Strahlung
+Manchmal: Myonen-Zerfall
+
+0.3 GeV: die Myomen gehen nicht durch den Block durch. Die Interaktion sieht man im Block.
+Meistens:
+Beta-Zerfall: mu- + p—>n + nu_mu 
++ durch Neutroneneinfang /Inelastische Streuung/ Erzeugung eines neuen Kerns wird Gamma Strahlung erzeugt (nicht dominant)
++ Ionisierung: gamma-Strahlung
++ durch gamma-Strahlung wird die Atomen im Material kurz angeregt und ein paar sehr kurzlebigen Elektronen werden ausgesendet, die Spuren sind sehr kurz und nach einer kurzen Zeit gibt die Elektronen die Energie in Photonen wieder ab. (Ionisierung)
++Bremstrahlung (not dominant)
++Compton
+Machmal:  nur Myonenzerfall + Ionisierung
++Bremstrahlung (not dominant)
+
+1GeV: die Myomen können durch das Block durchgehen
+Ionisierung ist dominant -> kurzlebige Elektronen + Photonen
+10 GeV: Ionisierung , EM-Schauer
+
+100 GeV: die Myomen können durch das Block durchgehen
+Ionisierung,, EM-Schauer,  selten Bremstrahlung, 
+Noch Seltener kommt auch beta-Zerfall dazu, 
+
+1000 GeV: die Myomen können durch das Block durchgehen
+Ionisierung & EM-Schauer sind dominant, manchmal passiert Bremstrahlung, sehr selten sieht man auch beta-Zerfall.
